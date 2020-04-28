@@ -4,7 +4,7 @@ April 20 - Today I designed the prototype for my website. It has all the feature
 
 Here are some screenshots:
 Homepage - 
-[https://github.com/rkchan06/music/blob/master/Screen%20Shot%202020-04-27%20at%209.08.50%20PM.png](https://github.com/rkchan06/music/blob/master/Screen%20Shot%202020-04-27%20at%209.08.50%20PM.png)
+[https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.08.50%20PM.png](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.08.50%20PM.png)
 [https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.08.59%20PM.png](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.08.59%20PM.png)
 [https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.09.06%20PM.png](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.09.06%20PM.png)
 [https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.09.20%20PM.png](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.09.20%20PM.png)
