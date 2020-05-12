@@ -1,3 +1,4 @@
 May 8 - Its been a while since I made an update on my coding project. I've been working on the site a bit however, there have been numerous obstacles so I haven't been able to spend as much time as I would like to. So far, I added the Paypal donations button on the donations page. The button is an integrated Paypal button with a second option below it to just insert a debit card/credit card information if someone does not have Paypal. This helps user accessibility which allows users to donate in different ways if they do not have one payment method. 
 
-Here are some screenshots: Donations page:
+Here are some screenshots: Donations page:![](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-05-11%20at%208.48.42%20PM.png)
+(https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-05-11%20at%208.48.57%20PM.png)(https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-05-11%20at%208.49.01%20PM.png)
