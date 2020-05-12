@@ -4,13 +4,13 @@ April 20 - Today I designed the prototype for my website. It has all the feature
 
 Here are some screenshots:
 Homepage - 
-![][https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.08.50%20PM.png]![]![](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.08.50%20PM.png)
-![][https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.08.59%20PM.png]![](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.08.59%20PM.png)
-![][https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.09.06%20PM.png]![](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.09.06%20PM.png)
-![][https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.09.20%20PM.png](![]https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.09.20%20PM.png)
+![](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.08.50%20PM.png)
+![](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.08.59%20PM.png)
+![](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.09.06%20PM.png)
+![](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.09.20%20PM.png)
 
 Donations page - 
-![][https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.09.29%20PM.png]![]![](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.09.29%20PM.png)
+![](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.09.29%20PM.png)
 
 Events page - 
-![][https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.09.36%20PM.png]![](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.09.36%20PM.png)
+![](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-04-27%20at%209.09.36%20PM.png)
