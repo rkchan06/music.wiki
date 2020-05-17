@@ -10,5 +10,8 @@ One thing that should be noted in the string concatenation is that %OD%OA means 
 
 Here are some screenshots of the actual code the website:
 ![](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-05-17%20at%202.35.06%20PM.png)
+
 After clicking the send message button: 
 ![](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-05-17%20at%202.35.28%20PM.png)
+
+Next steps: I want to make an error catching system in which if the values are not filled out in the text areas, the email will not be created and an alert will pop up which will say "mandatory fields not filled out".
