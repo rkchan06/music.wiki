@@ -1,0 +1,5 @@
+May 19 - I added the research information on each camp to each of the cards, one camp per card. They have different photos and informations for their respective camps. I also added some animations to each of the cards so it creates a mosaic, puzzle effect when the page loads. One problem I ran into was getting all three cards in the same row, however, I did make this work by reducing the margin-top to a negative value. This posed a problem because if the window is not in full screen, then all the cards are not in line and look wonky. This needs to be improved in the future
+
+Here are some screenshots: 
+![](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-05-21%20at%202.55.54%20PM.png)
+![](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-05-21%20at%202.56.01%20PM.png)
