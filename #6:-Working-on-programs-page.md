@@ -1,0 +1,5 @@
+May 17 - Worked on the programs page. Had to do a lot of research on different summer camps in the GTA. My idea for this page was to have a bunch of materialize cards that display on the page with basic information on camps. There will be a plus button on each card that when clicked on, a modal will open with even more information regarding that camp. I put a main photo on each card with their logo photo on top of that in the bottom left corner. I created one of the cards for one of the camps to get the basic format. This way I'll be able to use this format in order to create the rest of the cards. As shown below, each of the cards have a photo of the camp, their logo, a title, a plus button, and a short caption regarding the camp. 
+
+Here are some screenshots of my progress:
+![](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-05-21%20at%201.33.41%20PM.png)
+![](https://raw.githubusercontent.com/rkchan06/music/master/Screen%20Shot%202020-05-21%20at%201.33.48%20PM.png)
